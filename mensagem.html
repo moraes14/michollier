@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MagicMich</title>
+  <style>
+    body {
+      margin: 0;
+      display: flex;
+      background: linear-gradient(to right, pink 50%, white 50%);
+      height: 100vh;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    .mensagem {
+      width: 50%;
+      padding: 50px;
+      color: #73004d;
+      font-size: 18px;
+      box-sizing: border-box;
+    }
+
+    .carrossel {
+      width: 50%;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      overflow: hidden;
+      align-items: center;
+    }
+
+    .coluna {
+      display: flex;
+      flex-direction: column;
+      animation: subir 20s linear infinite;
+    }
+
+    .coluna.inversa {
+      animation: descer 20s linear infinite;
+    }
+
+    .coluna img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      margin-bottom: 10px;
+      border-radius: 10px;
+    }
+
+    @keyframes subir {
+      0% {
+        transform: translateY(0%);
+      }
+      100% {
+        transform: translateY(-50%);
+      }
+    }
+
+    @keyframes descer {
+      0% {
+        transform: translateY(0%);
+      }
+      100% {
+        transform: translateY(50%);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="mensagem">
+  <br>Mich</br>
+  <p>
+      Você tem uma luz que não dá pra explicar, ela simplesmente invade a gente, aquece, conforta e transforma. As suas lives
+são mais do que entretenimento... elas são abrigo. Elas me salvaram nos dias difíceis. sério. Você me salvou.
+O seu talento, a sua espontaneidade, o seu riso fácil, o jeito que você é inteira... isso tudo toca quem te assiste de um jeito que você talvez nem imagine. Você é engraçada, feliz, viva. Você é especial de um jeito raro, bonito, necessário.
+E mesmo quando a vida apertar, lembra disso: você nunca vai estar sozinha. Porque tem muita gente por aqui que te ama em silêncio, que foi salva por você e eu sou uma dessas pessoas.
+    </p>
+  </div>
+
+  <div class="carrossel">
+    <!-- Coluna 1 -->
+    <div class="coluna">
+      <img src="fotos/fotomich1.jpg" alt="">
+      <img src="fotos/fotosmich3.jpg" alt="">
+      <img src="fotos/fotomich5.jpg" alt="">
+      <img src="fotos/fotomich7.jpg" alt="">
+      <img src="fotos/fotomich9.jpg" alt="">
+      <!-- repetição para efeito infinito -->
+      <img src="fotos/fotomich1.jpg" alt="">
+      <img src="fotos/fotomich3.jpg" alt="">
+      <img src="fotos/fotomich5.jpg" alt="">
+      <img src="fotos/fotomich7.jpg" alt="">
+      <img src="fotos/fotomich9.jpg" alt="">
+    </div>
+
+    <!-- Coluna 2 (inversa) -->
+    <div class="coluna inversa">
+      <img src="fotos/fotomich2.jpg" alt="">
+      <img src="fotos/fotomich4.jpg" alt="">
+      <img src="fotos/fotomich6.jpg" alt="">
+      <img src="fotos/fotomich8.jpg" alt="">
+      <img src="fotos/fotomich10.jpg" alt="">
+      <!-- repetição -->
+      <img src="fotos/fotomich2.jpg" alt="">
+      <img src="fotos/fotomich4.jpg" alt="">
+      <img src="fotos/fotomich6.jpg" alt="">
+      <img src="fotos/fotomich8.jpg" alt="">
+      <img src="fotos/fotomich10.jpg" alt="">
+    </div>
+
+    <!-- Coluna 3 -->
+    <div class="coluna">
+      <img src="fotos/fotomich11.jpg" alt="">
+      <img src="fotos/fotomich12.jpg" alt="">
+      <img src="fotos/fotomich13.jpg" alt="">
+      <img src="fotos/fotomich14.jpg" alt="">
+      <img src="fotos/fotomich15.jpg" alt="">
+      <!-- repetição -->
+      <img src="fotos/fotomich11.jpg" alt="">
+      <img src="fotos/fotomich12.jpg" alt="">
+      <img src="fotos/fotomich13.jpg" alt="">
+      <img src="fotos/fotomich14.jpg" alt="">
+      <img src="fotos/fotomich15.jpg" alt="">
+    </div>
+  </div>
+
+</body>
+</html>
